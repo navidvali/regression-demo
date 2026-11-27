@@ -33,4 +33,5 @@ This project visualizes regression analysis by fitting predictive models to samp
 git clone [https://github.com/navidvali/regression-demo.git](https://github.com/navidvali/regression-demo.git)
 cd regression-demo
 # Install dependencies (update for your stack)
-pip install -r requirements.txt
+npm install
+npm run start
